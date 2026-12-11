@@ -44,6 +44,8 @@ If you are not sure where to place, you can create a pull request with a link to
 
 This section compiles free but not full software, i.e., you have to pay for extra features.
 
+- [FairValid](https://fairvalid.com) - Email verification through web, API and hosted MCP, with 300 shared free credits per month for eligible accounts and optional paid credit top-ups.
+
 ## TODO
 
 - Add software from [this](https://www.reddit.com/r/AskReddit/comments/atxdcb/what_free_software_is_so_good_you_cant_believe) and [this](https://www.reddit.com/r/AskReddit/comments/7x639l/what_free_software_is_so_good_you_cant_believe/) Reddit threads
