@@ -28,6 +28,10 @@ If you are not sure where to place, you can create a pull request with a link to
 - [Space Engine](http://spaceengine.org) - Space exploration simulator.
 - [Zotero](https://www.zotero.org) - Reference manager.
 
+## Internet
+
+- [Titanium Download Manager](https://github.com/anondevxx/titanium-download-manager) - Free cross-platform download manager for Windows, macOS and Linux.
+
 ## Maps & navigation
 
 - [Google Maps](https://www.google.com/maps) - Web-based maps by Google.
